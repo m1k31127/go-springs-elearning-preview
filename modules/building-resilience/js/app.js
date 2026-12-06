@@ -139,13 +139,13 @@
   var draw = {
     welcome: function (el) {
       el.innerHTML = '<div class="hero"><div class="hero-copy"><p class="kicker">Wellbeing &amp; performance</p><h1 class="display">Building Resilience</h1>' +
-        '<p class="lead">Like a G&amp;O spring, resilient people take the load, flex, and come back strong. A practical module for everyone, from the factory floor to the office.</p>' +
+        '<p class="lead">Like a G&amp;O spring, resilient people take the load, flex, and come back strong. A practical module for everyone at G&amp;O.</p>' +
         '<div class="chips-row"><span class="tag">About 20–25 minutes</span><span class="tag">Real G&amp;O situations</span><span class="tag">Self-check &amp; toolkit</span><span class="tag">Set 3 self-targets</span><span class="tag">10-question quiz</span></div></div>' +
         '<div class="hero-img"><div class="hero-spring">' + springSvg() + "</div></div></div>" +
         '<div class="panel"><h3>Quick check-in: how are you feeling today?</h3><p class="hint">There\'s no right answer and nothing is recorded. It just gets you thinking.</p><div class="mood">' +
         C.moods.map(function (m, i) { return '<button type="button" data-m="' + i + '" class="' + (S.mood === i ? "on" : "") + '"><span class="big">' + m.n + "</span>" + m.t + "</button>"; }).join("") +
         '</div><div id="moodMsg">' + (S.mood != null ? '<div class="reveal"><p>' + esc(C.moods[S.mood].m) + "</p></div>" : "") + "</div></div>" +
-        '<div class="panel" style="margin-top:16px"><h3>What you\'ll do</h3><div class="grid3" style="margin-top:10px"><div><b>1. Understand</b><p class="hint">What resilience is, how pressure becomes stress, and the signs to look out for in yourself and others.</p></div><div><b>2. Practise</b><p class="hint">Habits, drag &amp; drop activities and real situations from the factory floor and the office. Try a self-check and build your own toolkit.</p></div><div><b>3. Commit</b><p class="hint">Set three self-targets, learn how to support colleagues, pass a 10-question quiz (100% to pass, retries allowed) and take a printable plan away.</p></div></div></div>';
+        '<div class="panel" style="margin-top:16px"><h3>What you\'ll do</h3><div class="grid3" style="margin-top:10px"><div><b>1. Understand</b><p class="hint">What resilience is, how pressure becomes stress, and the signs to look out for in yourself and others.</p></div><div><b>2. Practise</b><p class="hint">Habits, drag &amp; drop activities and real situations from across G&amp;O. Try a self-check and build your own toolkit.</p></div><div><b>3. Commit</b><p class="hint">Set three self-targets, learn how to support colleagues, pass a 10-question quiz (100% to pass, retries allowed) and take a printable plan away.</p></div></div></div>';
       $$("[data-m]", el).forEach(function (b) {
         b.onclick = function () {
           S.mood = +b.dataset.m; $$("[data-m]", el).forEach(function (x) { x.classList.toggle("on", x === b); });
@@ -160,7 +160,7 @@
         '<div class="icard"><div class="n">2</div><h3>Recover</h3><p>Tough days happen. Rest, support and the right mindset help you get back to your best.</p></div>' +
         '<div class="icard"><div class="n">3</div><h3>Grow</h3><p>Every setback is a chance to learn something and do it differently next time.</p></div></div>' +
         '<div class="photo-band"><div class="img" style="background-image:url(assets/img/flowline.jpg)"></div><div class="txt"><h3>Why it matters at work</h3><ul><li><b>Safety:</b> a rested, focused mind makes safer decisions.</li><li><b>Quality:</b> calm, clear thinking helps us get it right first time.</li><li><b>Teamwork:</b> supported people support each other.</li><li><b>Wellbeing:</b> good habits help you feel better at work and at home.</li></ul></div></div>' +
-        '<div class="panel"><h3>Resilience is a skill, not a trait</h3><p>Nobody is born unbreakable. Like any skill on the factory floor, it gets better with practice, and it looks different for everyone.</p><p style="margin:0"><b>Over this module you will:</b> understand how pressure turns into stress, spot the signs, practise habits and real situations, build a toolkit and set three targets. You will also learn how to support others.</p></div>';
+        '<div class="panel"><h3>Resilience is a skill, not a trait</h3><p>Nobody is born unbreakable. Like any skill, it gets better with practice, and it looks different for everyone.</p><p style="margin:0"><b>Over this module you will:</b> understand how pressure turns into stress, spot the signs, practise habits and real situations, build a toolkit and set three targets. You will also learn how to support others.</p></div>';
       complete("what");
     },
     curve: function (el) {
@@ -189,8 +189,8 @@
     },
     signs: function (el) { bucketGame(el, C.signs, "signs", C.signs.end); },
     habits: function (el) {
-      el.innerHTML = '<p class="kicker">' + kick("habits") + '</p><h2>Six practical habits</h2><p class="lead">Tap each card to open it and see how it looks in practice on the factory floor and in the office. Small, everyday habits add up.</p><div class="counter" id="hcount"></div><div class="grid3" id="hgrid">' +
-        C.habits.map(function (h, i) { return '<button type="button" class="habit' + (S.opened[i] ? " open" : "") + '" data-h="' + i + '"><span class="hn">HABIT ' + (i + 1) + '</span><span class="ht">' + esc(h.t) + '</span><span class="hb">' + esc(h.b) + '</span><span class="hx"><b>On the factory floor</b>' + esc(h.f) + '<b>In the office</b>' + esc(h.o) + '</span><span class="tap">Tap to open</span></button>'; }).join("") + "</div>" +
+      el.innerHTML = '<p class="kicker">' + kick("habits") + '</p><h2>Six practical habits</h2><p class="lead">Tap each card to open it and see how it looks in practice at G&amp;O, whatever your role. Small, everyday habits add up.</p><div class="counter" id="hcount"></div><div class="grid3" id="hgrid">' +
+        C.habits.map(function (h, i) { return '<button type="button" class="habit' + (S.opened[i] ? " open" : "") + '" data-h="' + i + '"><span class="hn">HABIT ' + (i + 1) + '</span><span class="ht">' + esc(h.t) + '</span><span class="hb">' + esc(h.b) + '</span><span class="hx"><b>For example</b>' + esc(h.f) + '<b>And also</b>' + esc(h.o) + '</span><span class="tap">Tap to open</span></button>'; }).join("") + "</div>" +
         '<div class="photo-band"><div class="img" style="background-image:url(assets/img/team.jpg)"></div><div class="txt"><h3>Quick tip for managers</h3><p>Model these habits yourself. Take your breaks, say thank you, and make it normal to ask for help. Teams copy what they see.</p></div></div>';
       function upd() {
         var n = C.habits.filter(function (h, i) { return S.opened[i]; }).length;
@@ -306,7 +306,7 @@
       }
       el.innerHTML = '<p class="kicker">' + kick("targets") + '</p><h2>Set your 3 self-targets</h2><p class="lead">Choose three small, specific things you will do to build your resilience over the next month. Type your own, or tap a suggestion to start you off' + (sg.length === 6 && S.assess.every(function (v) { return v > 0; }) ? " (the first four come from your self-check)" : "") + '.</p><div class="panel" id="tpanel"></div>' +
         '<div class="panel"><h3>Ideas to get you started</h3><div class="sugg" id="sugg">' + sg.map(function (s, i) { return '<button type="button" data-s="' + i + '">+ ' + esc(s) + "</button>"; }).join("") + '</div><p class="hint" style="margin:10px 0 0">Tip: a good target says what you will do and how often.</p></div>';
-      var tp = $("#tpanel"), ph = ["e.g. I will take my full break away from my workstation every shift", "e.g. I will say thank you to one colleague each day", "e.g. I will ask for help as soon as I feel stuck"];
+      var tp = $("#tpanel"), ph = ["e.g. I will take my full break away from my workstation every day", "e.g. I will say thank you to one colleague each day", "e.g. I will ask for help as soon as I feel stuck"];
       tp.innerHTML = [0, 1, 2].map(function (i) {
         return '<div class="target" id="tg' + i + '"><div class="tn">' + (i + 1) + '</div><div><label for="t' + i + '">My target ' + (i + 1) + '</label><textarea id="t' + i + '" maxlength="140" placeholder="' + esc(ph[i]) + '">' + esc(S.targets[i]) + '</textarea><div class="cc" id="cc' + i + '"></div></div></div>';
       }).join("");
@@ -335,7 +335,7 @@
       el.innerHTML = '<p class="kicker">' + kick("support") + '</p><h2>Supporting colleagues</h2><p class="lead">You don\'t need to be an expert to make a difference. A simple, kind conversation can be a turning point, whether you\'re a colleague or a manager. Use <b>Notice, Ask, Listen, Signpost</b>. Tap each step.</p><div class="counter" id="ccount"></div>' +
         '<div class="grid2" id="cgrid">' + K.map(function (k, i) { return '<button type="button" class="habit' + (S.convo[i] ? " open" : "") + '" data-c="' + i + '"><span class="hn">STEP ' + (i + 1) + '</span><span class="ht">' + esc(k.t) + '</span><span class="hb">' + esc(k.b) + '</span><span class="tap">Tap to open</span></button>'; }).join("") + '</div>' +
         '<div class="mgrbox"><h3>If you manage people</h3><ul style="margin:6px 0 0;padding-left:18px">' + C.mgr.map(function (m) { return "<li>" + esc(m) + "</li>"; }).join("") + '</ul></div>' +
-        '<div class="support" style="margin-top:16px"><b>Remember:</b> you are not a counsellor. If someone may be in danger, or you are worried about their safety, get help straight away and tell your manager or HR.</div>';
+        '<div class="support" style="margin-top:16px"><b>Remember:</b> you are not a counsellor. If someone may be in danger, or you are worried about their safety, call 999 first, then Samaritans on 116 123 (free, 24/7), and tell your manager or HR.</div>';
       function upd() {
         var n = K.filter(function (k, i) { return S.convo[i]; }).length;
         $("#ccount").innerHTML = K.map(function (k, i) { return '<span class="dot' + (S.convo[i] ? " on" : "") + '"></span>'; }).join("") + "&nbsp; " + n + " of 4 explored";
@@ -360,7 +360,7 @@
       el.innerHTML = '<div class="result"><p class="kicker" style="color:#f3b3c0">Module passed</p><div class="bigscore">100<small>%</small></div><h2>You\'re building resilience. Well done!</h2><p>Your result has been recorded. Now take your plan away and put it into practice.</p></div>' +
         '<div class="plan"><h3>My resilience action plan</h3><h4>My three self-targets</h4><ol>' + plan + '</ol>' + (tk ? '<h4>My resilience toolkit</h4><div class="tkl">' + tk + "</div>" : "") + (S.tkNote.trim() ? '<h4>I\'ll reach for it</h4><p style="margin:0;color:var(--ink);font-weight:600">' + esc(S.tkNote) + "</p>" : "") + '<p style="margin:16px 0 14px" class="hint">Tip: tell a colleague or your manager what you\'re working on, and check back in a month.</p>' +
         '<div class="plan-actions"><button class="btn btn-primary" id="pPrint">Print / save as PDF</button><button class="btn btn-dark" id="pDown">Download as text file</button></div></div>' +
-        '<div class="support"><b>Support is there when you need it.</b> If things feel too much, talk to your line manager or HR in confidence, and use the wellbeing support your company offers. If you ever feel unsafe or in crisis, call 999, or call Samaritans free on 116 123, 24 hours a day.</div>' +
+        '<div class="support"><b>Support is there when you need it.</b> If things feel too much, talk to your line manager or HR in confidence, and use the wellbeing support your company offers. If you ever feel unsafe or in crisis, call 999 first, then Samaritans on 116 123 (free, 24/7).</div>' +
         '<div class="photo-band"><div class="img" style="background-image:url(assets/img/design.jpg)"></div><div class="txt"><h3>Thank you</h3><p>Small habits, practised often, build strong people and a strong team. Press Finish when you\'re done.</p></div></div>';
       complete("finish"); buildPrint(); $("#pPrint").onclick = doPrint; $("#pDown").onclick = doDownload; confetti(70);
     }

@@ -42,14 +42,14 @@
     pollOptions: [
       { id: "chance", label: "Everyone gets a fair chance to learn, progress and be heard." },
       { id: "respect", label: "People can be themselves without fear of comments or “banter” that cross the line." },
-      { id: "merit", label: "Decisions on shifts, overtime and training are made on merit — not assumptions." },
+      { id: "merit", label: "Decisions on overtime, training and development are made on merit — not assumptions." },
       { id: "voice", label: "If something feels wrong, you can speak up and be taken seriously." }
     ],
     pollReveal: "All of these belong in a fair workplace. G&O’s Equal Opportunities Policy aims to make sure no job applicant, employee or worker is discriminated against, directly or indirectly, because of a protected characteristic. The company also commits to a “neutral working environment in which no employee or worker feels under threat or intimidated.” That is the standard this module is built around.",
 
     characteristicsIntro: "UK law — the Equality Act 2010 — and G&O’s Equal Opportunities Policy protect people from discrimination on nine grounds, known as the protected characteristics. Tap every card to see a realistic workplace example. You will need all 9 to continue.",
     characteristics: [
-      { id: "age", name: "Age", icon: "age", example: "Assuming an experienced colleague is “too old” for a new CNC programme, or that a younger starter “won’t be reliable on nights”, and quietly leaving them off the list." },
+      { id: "age", name: "Age", icon: "age", example: "Assuming an experienced colleague is “too old” for a new CNC programme, or that a younger starter “won’t be reliable on overtime”, and quietly leaving them off the list." },
       { id: "disability", name: "Disability", icon: "disability", example: "A colleague with a hearing impairment asks for a short written follow-up after noisy factory-floor briefings. Refusing to consider that request, without a good reason, can be unlawful." },
       { id: "gender", name: "Gender reassignment", icon: "gender", example: "Repeatedly using the wrong name or pronouns for a trans colleague, or gossiping about their status, can be harassment — even if someone claims it was “only a joke”." },
       { id: "marriage", name: "Marriage and civil partnership", icon: "marriage", example: "Passing someone over for a development day because “they’ve just got married, they won’t want the extra responsibility.” Personal life is not a reason to close a door." },
@@ -100,7 +100,7 @@
       },
       {
         id: "s2",
-        where: "Shifts and development",
+        where: "Overtime and development",
         title: "Who gets the training place?",
         story: "A weekend overtime slot and a short upskilling session on a new process are being lined up. A team leader says they will only ask “the younger lads” — they assume an older colleague “won’t want the late hours”, and that a colleague who recently announced her pregnancy “will be off soon anyway”. Both people are fully capable and have not been asked.",
         choices: [
@@ -125,7 +125,7 @@
     speakIntro: "Everyone at G&O has a part to play. If something is wrong, there is a clear way to raise it — set out in the Colleague Handbook.",
     roles: [
       { title: "Everyone", items: ["Treat colleagues, contractors, visitors and applicants with dignity and respect.", "Do not take part in, laugh along with, or ignore discrimination, harassment, bullying or victimisation.", "If you witness it, take appropriate steps: intervene if you feel able, support the person, or report it — including on their behalf.", "Keep complaints and investigations confidential, on a need-to-know basis."] },
-      { title: "Team leaders and managers", items: ["Set the tone. Model fair decisions on shifts, overtime, training and recruitment.", "Take every concern seriously, whatever the seniority of the person involved, and whether it is a one-off or repeated.", "Consider reasonable adjustments and do not decide for people on the basis of a protected characteristic.", "If a concern is raised, follow the handbook procedure — do not hope it blows over."] }
+      { title: "Team leaders and managers", items: ["Set the tone. Model fair decisions on overtime, training and recruitment.", "Take every concern seriously, whatever the seniority of the person involved, and whether it is a one-off or repeated.", "Consider reasonable adjustments and do not decide for people on the basis of a protected characteristic.", "If a concern is raised, follow the handbook procedure — do not hope it blows over."] }
     ],
     informalSteps: [
       "You may be able to resolve it yourself by explaining clearly to the person that their behaviour is not welcome, is contrary to policy, and must stop.",
@@ -163,9 +163,9 @@
           { id: "a", text: "Length of service with the company" },
           { id: "b", text: "Gender reassignment", correct: true },
           { id: "c", text: "Home postcode" },
-          { id: "d", text: "Whether someone works days or nights" }
+          { id: "d", text: "Whether someone works full-time or part-time" }
         ],
-        why: "The nine protected characteristics are: age; disability; gender reassignment; marriage and civil partnership; pregnancy and maternity; race; religion or belief; sex; and sexual orientation. Length of service, postcode and shift pattern are not protected characteristics."
+        why: "The nine protected characteristics are: age; disability; gender reassignment; marriage and civil partnership; pregnancy and maternity; race; religion or belief; sex; and sexual orientation. Length of service, postcode and working pattern are not protected characteristics."
       },
       {
         id: "q2",

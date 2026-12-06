@@ -11,17 +11,17 @@ window.GO_CONTENT = {
     { t: "Pause and breathe", b: "When pressure builds, stop for a moment. Breathe in slowly for 4, out for 6, a few times. It gives your thinking brain time to catch up before you react.", f: "After a stoppage, take three slow breaths and check your next step before you restart.", o: "Before replying to a tense email, pause, breathe, and read it again." },
     { t: "Look after the basics", b: "Sleep, water, regular food, movement and your proper breaks. They are not extras. A rested, fuelled body copes far better with a hard day.", f: "Take your full break away from the machine, and keep water close by.", o: "Step away from the screen at lunch, and stand up and stretch regularly." },
     { t: "Check your thinking", b: "Notice the story you are telling yourself. Swap \"I always get this wrong\" for \"I haven't got this yet, so what can I learn?\"", f: "After a scrapped part, ask \"what can we learn about the process?\" instead of \"I'm rubbish\".", o: "After tough feedback, ask \"what can I use from this?\" instead of \"I'm no good\"." },
-    { t: "Stay connected", b: "Talk to people. A quick chat on a break, a thank you, or checking in on a colleague who is quiet makes the whole team stronger.", f: "Have a quick chat at the start of a shift, and offer a hand to someone who is falling behind.", o: "Pick up the phone or walk over instead of only sending messages." },
+    { t: "Stay connected", b: "Talk to people. A quick chat on a break, a thank you, or checking in on a colleague who is quiet makes the whole team stronger.", f: "Have a quick chat at the start of the day, and offer a hand to someone who is falling behind.", o: "Pick up the phone or walk over instead of only sending messages." },
     { t: "Focus on what you control", b: "You cannot control every order, change or mood. You can control your next step, your attitude and who you ask for help. Start there, one thing at a time.", f: "When the schedule changes, ask \"what is the next job I can do well?\"", o: "Write your top three jobs for the day and park the rest." },
     { t: "Ask early, learn, celebrate", b: "Ask for help before things pile up. After a tough day, ask \"what went well and what will I try next time?\" and notice your small wins.", f: "Tell your team leader about a problem early, before it becomes a delay.", o: "At the end of the week, note one thing that went well." }
   ],
   suggestions: [
-    "Take my full break away from my workstation every shift.",
+    "Take my full break away from my workstation every day.",
     "Pause and take three slow breaths before I react to something stressful.",
     "Thank or check in with one colleague each day.",
     "Ask for help as soon as I feel stuck, not at the end of the day.",
     "Write down one thing that went well at the end of each week.",
-    "Drink water regularly and get a proper night's sleep before a long shift."
+    "Drink water regularly and get a proper night's sleep, especially before a long day."
   ],
   thinking: {
     title: "Helpful or unhelpful thinking?",
@@ -46,7 +46,7 @@ window.GO_CONTENT = {
       { s: "A rush order lands mid-afternoon and everything feels urgent.", a: "Pause, list the jobs, and tackle one priority at a time.", w: "Right. Breaking it down stops overwhelm." },
       { s: "Feedback from a manager feels harsh.", a: "Take a breath, ask for an example, and pick out what you can use.", w: "Yes. Staying curious beats staying defensive." },
       { s: "A colleague has seemed quiet and withdrawn lately.", a: "Check in with a kind, private chat and listen.", w: "Exactly. A small conversation can mean a lot." },
-      { s: "You are worn out after a run of long shifts.", a: "Protect your rest: take full breaks, drink water, wind down before sleep.", w: "Correct. Recovery is part of performing well." },
+      { s: "You are worn out after a run of long days.", a: "Protect your rest: take full breaks, drink water, wind down before sleep.", w: "Correct. Recovery is part of performing well." },
       { s: "A job didn't go right and you feel bad about it.", a: "Reflect without blame: what happened, and what will I try next time?", w: "Yes. Learning from it makes you stronger." }
     ]
   },
@@ -76,7 +76,7 @@ window.GO_CONTENT = {
     { q: "Which could be a sign that a colleague is struggling with stress?", o: ["A noticeable change from how they normally are, such as being withdrawn, snappy, or making more mistakes", "They asked a question in a meeting", "They took their lunch break", "They had a busy day"], c: 0, e: "Look for changes from someone's normal. Small changes noticed early make it easier to help." },
     { q: "Resilience is...", o: ["Something you are born with or without", "A skill you can build with practice", "Only for people in senior roles", "Only needed in a crisis"], c: 1, e: "It can be learned and strengthened, just like any other skill." },
     { q: "When is the best time to ask for help?", o: ["Early, before things pile up", "Only when everything has gone wrong", "Never, it shows weakness", "After you've left for the day"], c: 0, e: "Asking early is a sign of good judgement and is what teams are for." },
-    { q: "Which makes the best self-target?", o: ["\"Be less stressed\"", "\"Take my full break away from my workstation every shift this month\"", "\"Be perfect\"", "\"Never make a mistake\""], c: 1, e: "Small, specific and realistic targets are the ones you actually achieve." }
+    { q: "Which makes the best self-target?", o: ["\"Be less stressed\"", "\"Take my full break away from my workstation every day this month\"", "\"Be perfect\"", "\"Never make a mistake\""], c: 1, e: "Small, specific and realistic targets are the ones you actually achieve." }
   ],
   pressure: {
     p: "Pressure is the demand on you from outside: a deadline, a rush order, an audit, a change of plan.",

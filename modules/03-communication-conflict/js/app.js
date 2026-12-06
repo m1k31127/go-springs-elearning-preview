@@ -174,7 +174,7 @@
   var draw = {
     welcome: function (el) {
       el.innerHTML = '<div class="screen"><div class="hero"><div class="hero-copy"><p class="kicker">Management &amp; Leadership pathway &middot; Module 3</p><h1 class="display">Communication &amp; Conflict Management</h1>' +
-        '<p class="lead">The conversations you avoid are the ones that cost you most. This module is about having the right conversation, early, calmly and with the facts, whether it\'s on the factory floor or in the office.</p>' +
+        '<p class="lead">The conversations you avoid are the ones that cost you most. This module is about having the right conversation, early, calmly and with the facts, whatever your area.</p>' +
         '<div class="chips-row"><span class="tag">About 20&ndash;25 minutes</span><span class="tag">Honest self-rating</span><span class="tag">Listening Meter game</span><span class="tag">Build the SBI game</span><span class="tag">Real G&amp;O situations</span><span class="tag">10-question quiz</span></div></div>' +
         '<div class="hero-img team"></div></div>' +
         '<div class="panel"><h3>What you\'ll do</h3><div class="grid3" style="margin-top:10px"><div><b>1. Be honest</b><p class="hint">Rate how you really handle difficult conversations today and spot your default style under pressure.</p></div>' +

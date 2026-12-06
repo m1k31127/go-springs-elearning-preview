@@ -106,7 +106,7 @@
     stage.innerHTML = '<section class="hero fade-in"><div class="hero-bg" style="background-image:url(assets/img/office.jpg)"></div><div class="hero-in">' +
       '<div class="hero-text"><div class="kicker" style="color:#fff">People Hub · Basics</div><h1>Your guide to <em>People Hub</em></h1>' +
       '<p class="lead">What People Hub is, what it does and how to use it, followed by a hands-on practice in a safe copy of the system.</p>' +
-      '<div class="chips"><span class="chip">For colleagues &amp; managers</span><span class="chip">About 20 minutes</span><span class="chip">100% pass mark</span></div>' +
+      '<div class="chips"><span class="chip">For everyone at G&amp;O</span><span class="chip">About 20 minutes</span><span class="chip">100% pass mark</span></div>' +
       '<button class="btn btn-primary" data-go="what" id="startBtn">Let’s go</button></div>' +
       '<div class="steve-stack"><div class="bubble" id="wBubble"><span class="who">Steve Boyd · Managing Director</span><span class="txt"></span></div>' + steveHTML("waving") + '</div></div></section>';
     st.done.welcome = true;
@@ -121,7 +121,7 @@
     C.can.forEach(function (c, i) { h += '<button class="reveal" data-can="' + i + '"><span class="tick">✓</span><div class="ic">' + c.ic + '</div><h3>' + esc(c.t) + '</h3><div class="tap">Tap to reveal</div><div class="more">' + esc(c.d) + "</div></button>"; });
     h += '</div><div class="split" style="margin-top:30px"><div><h3>What isn’t in People Hub <span class="chip light" id="cnt2">0 / ' + C.notIn.length + '</span></h3><div class="grid">';
     C.notIn.forEach(function (c, i) { h += '<button class="reveal notin" data-not="' + i + '" style="min-height:0"><span class="tick">✓</span><div class="ic">' + c.ic + '</div><h3 style="color:#fff">' + esc(c.t) + '</h3><div class="tap">Tap to reveal</div><div class="more">' + esc(c.d) + "</div></button>"; });
-    h += '</div></div><div class="photo" style="min-height:420px;background-image:url(assets/img/factory.jpg)"><div class="cap">Office, factory floor or on the move. People Hub works on your own computer, tablet or phone.</div></div></div></div>';
+    h += '</div></div><div class="photo" style="min-height:420px;background-image:url(assets/img/factory.jpg)"><div class="cap">Wherever you work, People Hub works on your own computer, tablet or phone.</div></div></div></div>';
     stage.innerHTML = h; say(C.steve.what);
     $$("[data-can]").forEach(function (b) { b.onclick = function () { b.classList.add("open"); st.opened[b.dataset.can] = 1; $("#cnt1").textContent = Object.keys(st.opened).length + " / " + C.can.length; refresh(); cheer(); }; });
     $$("[data-not]").forEach(function (b) { b.onclick = function () { b.classList.add("open"); st.notOpened[b.dataset.not] = 1; $("#cnt2").textContent = Object.keys(st.notOpened).length + " / " + C.notIn.length; refresh(); cheer(); }; });

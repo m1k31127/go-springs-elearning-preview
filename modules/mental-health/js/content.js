@@ -35,7 +35,7 @@ window.GO_MH = {
         { t: "Say ‘You’ve been quiet lately. How are you doing?’ somewhere private, then listen.", g: 2, f: "Best answer. A private, open question, then listening without rushing to fix it." },
         { t: "Tell the whole team you’re worried about them.", g: 0, f: "This could embarrass them. Keep it private and respect their dignity." }
       ] },
-    { place: "After a shift", story: "A colleague tells you they’re struggling to cope, then says ‘Please don’t tell anyone’.",
+    { place: "After work", story: "A colleague tells you they’re struggling to cope, then says ‘Please don’t tell anyone’.",
       opts: [
         { t: "Promise to keep it a secret whatever happens.", g: 0, f: "Don’t promise absolute secrecy. If someone might be at risk, you may need to get help." },
         { t: "Thank them for trusting you, listen, and gently suggest speaking to Lisa or their GP.", g: 2, f: "Best answer. Thank them, listen, respect their privacy and signpost to support." },
@@ -44,7 +44,7 @@ window.GO_MH = {
     { place: "In a break room", story: "A colleague says they feel hopeless and have thought about ending their life.",
       opts: [
         { t: "Change the subject to avoid making it worse.", g: 0, f: "Avoiding the subject can leave them alone with those thoughts." },
-        { t: "Stay with them, listen, ask directly if they are thinking of suicide, and get help. Call 999 if they are in immediate danger, or call Samaritans on 116 123.", g: 2, f: "Best answer. Asking directly does not put the idea in someone’s head. Stay with them and get help straight away." },
+        { t: "Stay with them, listen, ask directly if they are thinking of suicide, and get help. Call 999 first if they are in immediate danger, then Samaritans on 116 123 (free, 24/7).", g: 2, f: "Best answer. Asking directly does not put the idea in someone’s head. Stay with them and get help straight away." },
         { t: "Wait to see if they feel better tomorrow.", g: 0, f: "Don’t wait. Take it seriously and get support now." }
       ] }
   ],
@@ -61,7 +61,7 @@ window.GO_MH = {
     { t: "Feeling well", c: "g", notice: "Sleeping reasonably, in a steady mood, able to cope, and interested in work and life.", helps: "Keep up what works: breaks, time with people, activity. Check in on others.", who: "You’re in a good place to be the person others lean on." },
     { t: "Under pressure", c: "y", notice: "More tired or tense than usual, a shorter temper, or finding it harder to switch off. This is common and often temporary.", helps: "Slow down where you can. Talk to someone, take your breaks, protect your sleep.", who: "A friend, family, a colleague you trust, or your line manager." },
     { t: "Struggling", c: "o", notice: "Poor sleep for weeks, pulling away from people, mistakes at work, feeling overwhelmed or low most days.", helps: "Don’t wait for it to pass. Reach out early and ask for support.", who: "Lisa (MHFA) through People Hub, your GP, or Samaritans on 116 123." },
-    { t: "In crisis", c: "r", notice: "Feeling hopeless, thinking about self-harm or suicide, or unable to keep yourself safe.", helps: "This needs urgent help. Do not wait. Stay with the person if it’s someone else.", who: "999 in immediate danger. Samaritans 116 123 (free, 24 hours). NHS 111, mental health option." }
+    { t: "In crisis", c: "r", notice: "Feeling hopeless, thinking about self-harm or suicide, or unable to keep yourself safe.", helps: "This needs urgent help. Do not wait. Stay with the person if it’s someone else.", who: "Call 999 first if there is immediate danger, then Samaritans on 116 123 (free, 24/7). NHS 111, mental health option." }
   ],
   factors: [
     { s: "Unmanageable workload or constant deadlines", risk: true, why: "Sustained pressure without recovery is a common cause of work-related stress." },
@@ -71,7 +71,7 @@ window.GO_MH = {
     { s: "Unclear role or shifting expectations", risk: true, why: "Not knowing what is expected is a well-known source of stress." },
     { s: "Having some say in how you do your work", risk: false, why: "A sense of control is protective, even when the work is busy." },
     { s: "Bullying, harassment or unfair treatment", risk: true, why: "These harm mental health. Raise concerns using the handbook routes." },
-    { s: "Regular breaks and time to recover", risk: false, why: "Recovery time lets people sustain effort over a long shift or week." }
+    { s: "Regular breaks and time to recover", risk: false, why: "Recovery time lets people sustain effort over a long day or week." }
   ],
   rate: [
     "I’m sleeping well most nights.",
@@ -139,7 +139,7 @@ window.GO_MH = {
     ], d: ["“Talking can help”", "“Early support helps”", "“Breaks are good for you”"] }
     ,{ q: "Name something that can put pressure on people at work.", a: [
       { t: "Heavy workload or tight deadlines", p: 30, k: ["workload", "deadline", "busy", "overload", "too much", "pressure", "targets"] },
-      { t: "Long hours or shift patterns", p: 22, k: ["hours", "shift", "overtime", "night", "tired", "early"] },
+      { t: "Long hours or overtime", p: 22, k: ["hours", "overtime", "tired", "early", "late", "long"] },
       { t: "Worries outside work (money, family)", p: 18, k: ["money", "family", "home", "bills", "financ", "debt", "health", "bereave", "relationship"] },
       { t: "Conflict with colleagues or managers", p: 17, k: ["conflict", "bully", "argu", "colleague", "manager", "boss", "toxic", "harass"] },
       { t: "Unclear role or lack of control", p: 13, k: ["unclear", "control", "role", "expectation", "say", "change", "uncertain", "job security"] }
@@ -152,7 +152,7 @@ window.GO_MH = {
     { q: "How do you ask to speak to Lisa through People Hub?", a: "Wellbeing, then Speak to a Mental Health Aider", w: ["Leave a comment on your timesheet", "Send a leave request", "Raise it in the training catalogue"], why: "Open Wellbeing in People Hub and choose Speak to a Mental Health Aider." },
     { q: "Who can see your request to speak to a Mental Health Aider in People Hub?", a: "Only the Aider you chose. Your manager and HR cannot see it", w: ["Your line manager", "The whole HR team", "Everyone in your department"], why: "Requests are private to the Aider you choose, so use it with confidence." },
     { q: "A colleague has been withdrawn and tired for weeks. What is a good first step?", a: "Find a private moment, ask how they are, and listen", w: ["Wait until it affects their work", "Tell the rest of the team", "Tell them to cheer up"], why: "A private, caring conversation is the best start." },
-    { q: "Someone is in immediate danger. What should you do?", a: "Call 999. Samaritans (116 123) are free, any time, for support", w: ["Wait and see how they feel tomorrow", "Email HR when you are next in", "Ask them to keep it to themselves"], why: "In immediate danger call 999. Samaritans are available 24 hours on 116 123." },
+    { q: "Someone is in immediate danger. What should you do?", a: "Call 999 first. Then Samaritans (116 123) are free, 24/7, for support", w: ["Wait and see how they feel tomorrow", "Email HR when you are next in", "Ask them to keep it to themselves"], why: "In immediate danger call 999 first. Then Samaritans are available 24/7 on 116 123." },
     { q: "Which of these is a myth?", a: "People never recover from mental health problems", w: ["Everyone has mental health", "Support early can help", "Mental health problems are common"], why: "Many people recover or manage well, particularly with early support." },
     { q: "Which is one of the NHS ‘5 steps to mental wellbeing’?", a: "Connect with other people", w: ["Work longer hours", "Avoid talking about feelings", "Skip breaks to catch up"], why: "The five steps: connect, be active, learn, give and take notice." },
     { q: "A colleague confides they are struggling and asks you to keep it secret. What is the best approach?", a: "Listen, thank them for trusting you, and encourage support such as Lisa or their GP", w: ["Promise to tell absolutely nobody, ever", "Tell their manager straight away", "Tell them it’s not that serious"], why: "Listen and encourage support. Don’t promise secrecy if someone may be at risk." }

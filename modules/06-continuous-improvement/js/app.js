@@ -205,7 +205,7 @@
   var draw = {
     welcome: function (el) {
       el.innerHTML = '<div class="hero"><div class="hero-copy"><p class="kicker">Management &amp; Leadership pathway · Module 6</p><h1 class="display">Continuous Improvement</h1>' +
-        '<p class="lead">Stop fixing the same problem twice. Find the real cause, remove waste, and lead change that sticks, on the factory floor and in the office.</p>' +
+        '<p class="lead">Stop fixing the same problem twice. Find the real cause, remove waste, and lead change that sticks, whatever your area.</p>' +
         '<div class="chips-row"><span class="tag">About 20–25 minutes</span><span class="tag">3 real scenarios</span><span class="tag">3 games</span><span class="tag">10-question quiz</span><span class="tag">My commitments</span></div></div><div class="hero-img"></div></div>' +
         '<div class="panel"><h3>This is a first step, not a tick-box</h3><p>The aim isn\'t to pass a quiz. It\'s to change what you do on Monday morning. You\'ll be asked to be honest with yourself throughout, and you\'ll leave with commitments to take to your next one-to-one with your manager.</p>' +
         '<label for="mp" style="font-weight:800;display:block;margin:14px 0 6px">Before you start: what\'s one problem in your area that keeps coming back?</label><input class="mp-in" id="mp" maxlength="100" placeholder="e.g. the same reject on one part, late paperwork, missing tools" value="' + esc(S.mp) + '"><p class="hint" style="margin:6px 0 0">Optional, but keep it in mind. You\'ll come back to it at the end.</p></div>' +

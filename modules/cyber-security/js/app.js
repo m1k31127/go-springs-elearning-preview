@@ -9,7 +9,7 @@
   var LEVELS = [
     { type: "office", name: "Office Sweep", blurb: "Walk the office and fix the risks before they pile up. Fix 8 risks before the clock runs out. If 6 risks are open at once, it is a breach.", cfg: { time: 75, goal: 8, every: 6.5, cap: 6, initial: 2, visitor: false } },
     { type: "phish", name: "Phishing Inbox", blurb: "Sort 8 emails into SAFE or PHISH before the timer runs out. A wrong answer or a timeout costs a life.", cfg: { count: 8, seconds: 14 } },
-    { type: "office", name: "Late Shift", blurb: "Faster and busier. Fix 13 risks. Watch the front door: visitors may tailgate in. Challenge them.", cfg: { time: 75, goal: 13, every: 4.8, cap: 7, initial: 2, visitor: true } },
+    { type: "office", name: "The Rush", blurb: "Faster and busier. Fix 13 risks. Watch the front door: visitors may tailgate in. Challenge them.", cfg: { time: 75, goal: 13, every: 4.8, cap: 7, initial: 2, visitor: true } },
     { type: "phish", name: "Phish Storm", blurb: "12 emails and less time. Look at the sender, the link, the urgency and the attachment.", cfg: { count: 12, seconds: 9 } }
   ];
 

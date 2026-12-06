@@ -149,7 +149,7 @@
         '<div class="chips-row"><span class="tag">About 20 minutes</span><span class="tag">3 real G&amp;O scenarios</span><span class="tag">3 games</span><span class="tag">10-question quiz</span><span class="tag">My commitments</span></div></div>' +
         '<div class="hero-img" style="background-image:url(assets/img/hall.jpg)"></div></div>' +
         '<div class="grid3"><div class="icard"><div class="n">1</div><h3>Rate yourself</h3><p>Start with an honest look at how you manage performance today. You\'ll come back to it at the end.</p></div>' +
-        '<div class="icard"><div class="n">2</div><h3>Decide and play</h3><p>Make calls in real situations from the factory floor and the office. Read dashboards, fix objectives and run a performance conversation.</p></div>' +
+        '<div class="icard"><div class="n">2</div><h3>Decide and play</h3><p>Make calls in real situations from across G&amp;O. Read dashboards, fix objectives and run a performance conversation.</p></div>' +
         '<div class="icard"><div class="n">3</div><h3>Commit</h3><p>Leave with Start, Stop and Keep doing, plus 3 dated actions to take to your next one-to-one with your manager.</p></div></div>' +
         '<div class="photo-band"><div class="img" style="background-image:url(assets/img/team.jpg)"></div><div class="txt"><h3>What this module covers</h3><ul><li>Setting objectives that mean something</li><li>Monitoring performance with real data</li><li>Managing attendance and conduct fairly</li><li>Performance conversations that change things</li><li>Using data to make decisions</li></ul></div></div>';
       complete("welcome");

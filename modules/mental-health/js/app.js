@@ -118,14 +118,14 @@
   /* ---- Welcome ---- */
   function rWelcome() {
     return '<section class="hero hero-photo"><div class="hero-copy"><p class="kicker">Colleague learning · Wellbeing</p><h1>Mental Health Awareness</h1>' +
-      '<p class="lead">Looking after yourself and each other on the factory floor and in the office. Meet Lisa Faulkner, G&amp;O’s Mental Health First Aider, then play G&amp;O Family Fortunes.</p>' +
+      '<p class="lead">Looking after yourself and each other, whatever your role at G&amp;O. Meet Lisa Faulkner, G&amp;O’s Mental Health First Aider, then play G&amp;O Family Fortunes.</p>' +
       '<div class="hero-goals">' +
       goal("1", "Spot the signs", "What changes to look out for in yourself and colleagues.") +
       goal("2", "Know who to talk to", "How Lisa can help, and how to reach her through People Hub.") +
       goal("3", "Play and prove it", "A game-show quiz, then a short check. 100% to pass.") +
       '</div></div></section>' +
       '<div class="panel panel-note"><h3>Before you start</h3><p>This module covers sensitive topics. Take it at your own pace and take a break if you need one. You can leave and come back: your progress is saved.</p>' +
-      '<p><b>If you are in crisis or in immediate danger, call 999. Samaritans are free, any time, on 116 123.</b></p></div>';
+      '<p><b>If you are in crisis or in immediate danger, call 999 first. Then Samaritans are free, 24/7, on 116 123.</b></p></div>';
   }
   function goal(n, t, s) { return '<div class="goal-card"><div class="ic num-ic">' + n + "</div><strong>" + esc(t) + "</strong><span>" + esc(s) + "</span></div>"; }
 
@@ -267,7 +267,7 @@
       h += '<button type="button" class="five-card' + (S.five[i] ? " is-on" : "") + '" data-five="' + i + '"><span class="tick">' + (S.five[i] ? "✓" : "") + "</span><strong>" + esc(f.t) + "</strong><span>" + esc(f.p) + "</span></button>";
     });
     h += "</div>" + (count(S.five) ? '<p class="pledge">Your pledge for this week: <b>' + Object.keys(S.five).map(function (k) { return C.five[k].t; }).join(", ") + "</b>.</p>" : "") + "</div>";
-    h += '<div class="panel panel-note"><h3>If someone may be at risk</h3><p><b>Immediate danger: call 999.</b> Samaritans: <b>116 123</b> (free, 24 hours). Text <b>SHOUT</b> to <b>85258</b>. NHS 111: choose the mental health option. Speak to Lisa through People Hub for support at G&amp;O.</p></div>';
+    h += '<div class="panel panel-note"><h3>If someone may be at risk</h3><p><b>Immediate danger: call 999 first.</b> Then Samaritans: <b>116 123</b> (free, 24/7). Text <b>SHOUT</b> to <b>85258</b>. NHS 111: choose the mental health option. Speak to Lisa through People Hub for support at G&amp;O.</p></div>';
     return h;
   }
 
@@ -393,7 +393,7 @@
       if (it.ok && !ok) return;
       h += '<div class="review-item"><h3>' + (i + 1) + ". " + esc(it.q) + '</h3><span class="review-flag ' + (it.ok ? "ok" : "no") + '">' + (it.ok ? "Correct" : "Incorrect") + "</span>" + (it.ok ? "" : '<p class="ans">Your answer: ' + esc(it.yours) + "</p>") + '<p class="ans"><b>Answer:</b> ' + esc(it.right) + '</p><p class="why">' + esc(it.why) + "</p></div>";
     });
-    h += ok ? '<div class="panel panel-note"><h3>Remember</h3><p>Lisa Faulkner is G&amp;O’s Mental Health First Aider. Find her through <b>Wellbeing → Speak to a Mental Health Aider</b> in People Hub. In immediate danger call <b>999</b>; Samaritans are on <b>116 123</b>.</p></div><div style="text-align:center;margin-top:16px"><button class="btn btn-primary btn-lg" id="qFinish">Finish and close</button></div>' : '<div style="text-align:center;margin-top:16px"><button class="btn btn-primary btn-lg" id="qRetry">Retake the check</button></div>';
+    h += ok ? '<div class="panel panel-note"><h3>Remember</h3><p>Lisa Faulkner is G&amp;O’s Mental Health First Aider. Find her through <b>Wellbeing → Speak to a Mental Health Aider</b> in People Hub. In immediate danger call <b>999</b> first; then Samaritans are on <b>116 123</b> (free, 24/7).</p></div><div style="text-align:center;margin-top:16px"><button class="btn btn-primary btn-lg" id="qFinish">Finish and close</button></div>' : '<div style="text-align:center;margin-top:16px"><button class="btn btn-primary btn-lg" id="qRetry">Retake the check</button></div>';
     if (ok) setTimeout(function () { fanfare(); confetti(); }, 200);
     return h;
   }
