@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="GO-SPRINGS-MGMT-04-COACHING-2026" version="1.2"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <imsmd:lom>
+      <imsmd:general>
+        <imsmd:title>
+          <imsmd:langstring xml:lang="en-GB">G&amp;O Springs — Coaching &amp; Developing People</imsmd:langstring>
+        </imsmd:title>
+        <imsmd:description>
+          <imsmd:langstring xml:lang="en-GB">Management &amp; Leadership pathway, Module 4. Interactive e-learning for G&amp;O Springs managers, team leaders, supervisors and department heads. About 20-25 minutes: coaching versus instructing, the GROW model, identifying development needs, supporting underperforming employees, effective one-to-ones and developing future team leaders. Honest self-rating, three branching scenarios with reflection, three games (Coach or Tell?, GROW Builder, Plan the 1:1), a 10-question quiz (100% required to pass) and a printable commitments page.</imsmd:langstring>
+        </imsmd:description>
+      </imsmd:general>
+    </imsmd:lom>
+  </metadata>
+  <organizations default="GO_MGMT04_ORG">
+    <organization identifier="GO_MGMT04_ORG">
+      <title>G&amp;O Springs — Coaching &amp; Developing People</title>
+      <item identifier="ITEM_MGMT04" identifierref="RES_MGMT04">
+        <title>Coaching &amp; Developing People</title>
+        <adlcp:masteryscore>100</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES_MGMT04" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="assets/favicon.svg"/>
+      <file href="assets/fonts/Raleway-Variable.ttf"/>
+      <file href="assets/img/cnc.jpg"/>
+      <file href="assets/img/design.jpg"/>
+      <file href="assets/img/hall.jpg"/>
+      <file href="assets/img/quality.jpg"/>
+      <file href="assets/img/team.jpg"/>
+      <file href="assets/logo-slashes.svg"/>
+      <file href="assets/logo-white.svg"/>
+      <file href="assets/logo.svg"/>
+      <file href="css/base.css"/>
+      <file href="css/coach.css"/>
+      <file href="css/extra.css"/>
+      <file href="index.html"/>
+      <file href="js/app.js"/>
+      <file href="js/content.js"/>
+      <file href="js/scorm.js"/>
+      <file href="imsmanifest.xml"/>
+    </resource>
+  </resources>
+</manifest>

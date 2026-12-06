@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="GO-SPRINGS-CYBER-GAME-2026" version="1.2"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <imsmd:lom>
+      <imsmd:general>
+        <imsmd:title>
+          <imsmd:langstring xml:lang="en-GB">G&amp;O Springs — Cyber Security Basics</imsmd:langstring>
+        </imsmd:title>
+        <imsmd:description>
+          <imsmd:langstring xml:lang="en-GB">Interactive cyber security basics for G&amp;O Springs managers and colleagues: short knowledge sections followed by a retro security game. All knowledge questions correct and the game completed (100%) to pass.</imsmd:langstring>
+        </imsmd:description>
+      </imsmd:general>
+    </imsmd:lom>
+  </metadata>
+  <organizations default="GO_CYBER_ORG">
+    <organization identifier="GO_CYBER_ORG">
+      <title>G&amp;O Springs — Cyber Security Basics</title>
+      <item identifier="ITEM_CYBER" identifierref="RES_CYBER">
+        <title>Cyber Security Basics</title>
+        <adlcp:masteryscore>100</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES_CYBER" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <file href="assets/favicon.svg"/>
+      <file href="assets/fonts/Raleway-Variable.ttf"/>
+      <file href="assets/fonts/PressStart2P-Regular.ttf"/>
+      <file href="assets/logo-slashes.svg"/>
+      <file href="assets/logo-white.svg"/>
+      <file href="assets/img/hero.jpg"/>
+      <file href="assets/img/floor.jpg"/>
+      <file href="assets/img/quality.jpg"/>
+      <file href="assets/img/flowline.jpg"/>
+      <file href="css/styles.css"/>
+      <file href="js/scorm.js"/>
+      <file href="js/content.js"/>
+      <file href="js/game.js"/>
+      <file href="js/phish.js"/>
+      <file href="js/app.js"/>
+    </resource>
+  </resources>
+</manifest>

@@ -1,0 +1,215 @@
+/* G&O Springs — Equal Opportunities e-learning
+   Brand tokens from springs.aero / brand kit. Offline, no CDNs. */
+@font-face {
+  font-family: "Raleway";
+  src: url("../assets/fonts/Raleway-Variable.ttf") format("truetype-variations"),
+       url("../assets/fonts/Raleway-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --red: #C60231;
+  --red-dark: #9E0227;
+  --red-deep: #7A011E;
+  --logo-red: #C10B20;
+  --charcoal: #1D1D1B;
+  --ink: #1D1D1B;
+  --body: #3C3C3C;
+  --muted: #636363;
+  --faint: #999999;
+  --line: #DDDDDD;
+  --line-soft: #E6E6E6;
+  --page: #F3F3F2;
+  --white: #FFFFFF;
+  --silver: #B2B2B2;
+  --success: #1B6B45;
+  --success-bg: #E7F5EE;
+  --warn-bg: #F8EFE6;
+  --warn: #8A4B12;
+  --fail-bg: #FBEAEE;
+  --shadow: 0 10px 30px rgba(29, 29, 27, 0.08);
+  --shadow-lg: 0 18px 50px rgba(29, 29, 27, 0.14);
+  --radius: 14px;
+  --radius-sm: 8px;
+  --header-h: 68px;
+  --subnav-h: 54px;
+  --progress-h: 4px;
+  --footer-h: 76px;
+  --font: "Raleway", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font);
+  font-weight: 500;
+  color: var(--ink);
+  background: var(--page);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+button, input { font-family: inherit; }
+img, svg { max-width: 100%; display: block; }
+button { cursor: pointer; }
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+
+.app {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* —— Header —— */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--charcoal);
+  color: var(--white);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+}
+.topbar-accent { height: 3px; background: var(--red); }
+.topbar-inner {
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 22px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.brand-logo { height: 42px; width: auto; flex: 0 0 auto; }
+.brand-logo img { height: 42px; width: auto; }
+.brand-meta { flex: 1 1 auto; min-width: 0; }
+.brand-kicker {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--silver);
+  font-weight: 600;
+}
+.brand-title {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.brand-side {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 0 0 auto;
+}
+.time-pill, .score-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+.time-pill svg, .score-pill svg { width: 14px; height: 14px; }
+
+.progress-track {
+  height: var(--progress-h);
+  background: #2a2a28;
+}
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--red-deep), var(--red));
+  transition: width 0.45s ease;
+}
+
+/* —— Step nav —— */
+.stepnav {
+  background: #161615;
+  border-bottom: 1px solid #2a2a28;
+}
+.stepnav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  gap: 6px;
+  padding: 8px 16px 10px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.step-pill {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #bdbdb8;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 7px 11px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+.step-pill .num {
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: #2e2e2b;
+  color: #d0d0cc;
+  display: grid; place-items: center;
+  font-size: 10px;
+  font-weight: 700;
+}
+.step-pill.is-active {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red);
+}
+.step-pill.is-active .num { background: rgba(255,255,255,0.2); color: #fff; }
+.step-pill.is-done:not(.is-active) {
+  color: #fff;
+}
+.step-pill.is-done:not(.is-active) .num {
+  background: var(--success);
+  color: #fff;
+}
+.step-pill.is-locked { opacity: 0.45; cursor: not-allowed; }
+.step-pill:not(.is-locked):hover { background: rgba(255,255,255,0.08); color: #fff; }
+.step-pill.is-active:hover { background: var(--red); }
+
+/* —— Main stage —— */
+.stage {
+  flex: 1 1 auto;
+  padding: 28px 20px 130px;
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+}
+.screen { animation: rise 0.45s ease; }
+@keyframes rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+.kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin: 0 0 8px;
+}

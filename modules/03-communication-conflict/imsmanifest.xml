@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="GO-SPRINGS-MGMT03-COMMS-CONFLICT-2026" version="1.2"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <imsmd:lom>
+      <imsmd:general>
+        <imsmd:title>
+          <imsmd:langstring xml:lang="en-GB">G&amp;O Springs — Communication &amp; Conflict Management</imsmd:langstring>
+        </imsmd:title>
+        <imsmd:description>
+          <imsmd:langstring xml:lang="en-GB">Management &amp; Leadership pathway, module 3. Interactive e-learning for G&amp;O Springs managers, team leaders, supervisors and department heads. About 20-25 minutes: honest self-rating, avoid/attack/address styles, active listening, the Listening Meter game, SBI feedback, the Build the SBI game, three branching G&amp;O situations with reflection, resolving disagreements, a 10-question quiz (100% required to pass), before and after ratings and printable commitments.</imsmd:langstring>
+        </imsmd:description>
+      </imsmd:general>
+    </imsmd:lom>
+  </metadata>
+  <organizations default="GO_M03_ORG">
+    <organization identifier="GO_M03_ORG">
+      <title>G&amp;O Springs — Communication &amp; Conflict Management</title>
+      <item identifier="ITEM_M03" identifierref="RES_M03">
+        <title>Communication &amp; Conflict Management</title>
+        <adlcp:masteryscore>100</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES_M03" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="assets/favicon.svg"/>
+      <file href="assets/fonts/Raleway-Variable.ttf"/>
+      <file href="assets/img/cnc.jpg"/>
+      <file href="assets/img/design.jpg"/>
+      <file href="assets/img/flowline.jpg"/>
+      <file href="assets/img/hall.jpg"/>
+      <file href="assets/img/team.jpg"/>
+      <file href="assets/img/test.jpg"/>
+      <file href="assets/logo-slashes.svg"/>
+      <file href="assets/logo-white.svg"/>
+      <file href="assets/logo.svg"/>
+      <file href="css/base.css"/>
+      <file href="css/extra.css"/>
+      <file href="css/mod.css"/>
+      <file href="index.html"/>
+      <file href="js/app.js"/>
+      <file href="js/content.js"/>
+      <file href="js/scorm.js"/>
+      <file href="imsmanifest.xml"/>
+    </resource>
+  </resources>
+</manifest>

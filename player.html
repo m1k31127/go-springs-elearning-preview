@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Test player | G&amp;O Springs</title>
+<link rel="icon" href="assets/favicon.svg">
+<style>
+@font-face{font-family:Raleway;font-weight:100 900;font-display:swap;src:url(assets/Raleway-latin.woff2) format('woff2')}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{font-family:Raleway,system-ui,sans-serif;background:#1e1f21;color:#fff;display:flex;flex-direction:column}
+.bar{display:flex;align-items:center;gap:12px;padding:8px 14px;background:#2b2d30;border-bottom:3px solid #C60231;flex:0 0 auto;flex-wrap:wrap}
+.bar img{height:26px}
+.bar .t{font-weight:700;font-size:14px;flex:1;min-width:140px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pill{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#444;color:#fff}
+.pill.completed,.pill.passed{background:#1f8a4c}.pill.incomplete,.pill.failed{background:#b36b00}
+.btn{font:inherit;font-size:13px;font-weight:700;color:#fff;background:transparent;border:1px solid #777;border-radius:6px;padding:6px 12px;cursor:pointer;text-decoration:none}
+.btn:hover{border-color:#C60231;background:#C60231}
+.btn.red{background:#C60231;border-color:#C60231}
+.dbg{display:none;font:12px/1.5 ui-monospace,Menlo,monospace;background:#111;color:#9fe3b0;padding:8px 14px;max-height:160px;overflow:auto;white-space:pre-wrap}
+iframe{flex:1 1 auto;width:100%;border:0;background:#fff}
+</style><script src="modules.js"></script></head><body>
+<div class="bar">
+ <a class="btn" href="index.html">&larr; All modules</a>
+ <img src="assets/logo-white.svg" alt="G&O Springs">
+ <span class="t" id="title">Loading…</span>
+ <span class="pill" id="status">not attempted</span>
+ <button class="btn" id="dbgBtn" title="Show the SCORM data the module has saved">SCORM data</button>
+ <button class="btn red" id="reset" title="Erase saved progress for this module only">Reset progress</button>
+</div>
+<div class="dbg" id="dbg"></div>
+<iframe id="f" title="Module" allow="fullscreen"></iframe>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search), slug=(q.get('m')||'').replace(/[^a-z0-9-]/gi,'');
+  var KEY='goel-preview:'+slug, titleEl=document.getElementById('title');
+  var meta=(window.GO_MODULES||{})[slug];
+  titleEl.textContent=meta?meta.title:'Unknown module';
+  document.title=(meta?meta.title+' | ':'')+'G&O Springs test player';
+  var d0={'cmi.core.student_id':'preview-learner','cmi.core.student_name':'Preview, Mike','cmi.core.lesson_mode':'normal','cmi.core.credit':'credit','cmi.core.entry':'ab-initio','cmi.core.lesson_status':'not attempted','cmi.core.lesson_location':'','cmi.core.score.raw':'','cmi.core.score.min':'','cmi.core.score.max':'','cmi.core.total_time':'0000:00:00.00','cmi.core.exit':'','cmi.suspend_data':'','cmi.launch_data':'','cmi.comments':'','cmi.student_data.mastery_score':'100','cmi.student_data.max_time_allowed':'','cmi.student_data.time_limit_action':''};
+  var store=load();
+  function load(){try{var s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&s.d)return s}catch(e){}return {d:{},launches:0}}
+  function save(){if(window.__reset)return;try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+  function get(k){return store.d.hasOwnProperty(k)?store.d[k]:(d0.hasOwnProperty(k)?d0[k]:'')}
+  var inited=false,finished=false,err='0',log=[];
+  var ERR={'0':'No error','101':'General exception','201':'Invalid argument error','202':'Element cannot have children','203':'Element not an array - cannot have count','301':'Not initialized','401':'Not implemented error','402':'Invalid set value, element is a keyword','403':'Element is read only','404':'Element is write only','405':'Incorrect data type'};
+  var RO={'cmi.core.student_id':1,'cmi.core.student_name':1,'cmi.core.credit':1,'cmi.core.entry':1,'cmi.core.total_time':1,'cmi.core.lesson_mode':1,'cmi.launch_data':1,'cmi.student_data.mastery_score':1,'cmi.student_data.max_time_allowed':1,'cmi.student_data.time_limit_action':1,'cmi.comments_from_lms':1};
+  var WO={'cmi.core.session_time':1,'cmi.core.exit':1};
+  function rec(s){log.push(s);if(log.length>40)log.shift();render()}
+  window.API={
+    LMSInitialize:function(){err='0';inited=true;finished=false;store.launches++;
+      var resumed=store.d['cmi.suspend_data']||store.d['cmi.core.lesson_location'];
+      store.d['cmi.core.entry']=resumed?'resume':'ab-initio';
+      if(!store.d['cmi.core.lesson_status']||store.d['cmi.core.lesson_status']==='not attempted')store.d['cmi.core.lesson_status']='incomplete';
+      save();rec('LMSInitialize');return 'true'},
+    LMSFinish:function(){if(!inited){err='301';return 'false'}err='0';inited=false;finished=true;
+      var st=get('cmi.core.session_time');if(st)store.d['cmi.core.total_time']=addT(get('cmi.core.total_time'),st);
+      save();rec('LMSFinish');return 'true'},
+    LMSGetValue:function(k){if(!inited){err='301';return ''}
+      if(WO[k]){err='404';return ''}
+      if(k==='cmi.core._children'){err='0';return 'student_id,student_name,lesson_location,credit,lesson_status,entry,score,total_time,lesson_mode,exit,session_time'}
+      if(k==='cmi.core.score._children'){err='0';return 'raw,min,max'}
+      if(k==='cmi.objectives._count'||k==='cmi.interactions._count'){err='0';return '0'}
+      if(k==='cmi.suspend_data'||d0.hasOwnProperty(k)||store.d.hasOwnProperty(k)||k==='cmi.comments_from_lms'){err='0';return String(get(k))}
+      err='401';return ''},
+    LMSSetValue:function(k,v){if(!inited){err='301';return 'false'}
+      if(RO[k]){err='403';return 'false'}
+      if(k.indexOf('cmi.')!==0){err='201';return 'false'}
+      store.d[k]=String(v);err='0';save();rec('Set '+k+' = '+String(v).slice(0,60));render();return 'true'},
+    LMSCommit:function(){if(!inited){err='301';return 'false'}err='0';save();rec('LMSCommit');return 'true'},
+    LMSGetLastError:function(){return err},
+    LMSGetErrorString:function(c){return ERR[c]||'Unknown error'},
+    LMSGetDiagnostic:function(c){return ERR[c||err]||''}
+  };
+  function toS(t){var m=/^(\d+):(\d+):(\d+(?:\.\d+)?)$/.exec(t||'');return m?(+m[1])*3600+(+m[2])*60+parseFloat(m[3]):0}
+  function addT(a,b){var s=toS(a)+toS(b),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=(s%60).toFixed(2);function p(n,l){n=String(n);while(n.length<l)n='0'+n;return n}return p(h,4)+':'+p(m,2)+':'+p(x,5)}
+  function render(){
+    var st=get('cmi.core.lesson_status'),pill=document.getElementById('status');
+    pill.textContent=st;pill.className='pill '+st.replace(/\s/g,'');
+    var dbg=document.getElementById('dbg');
+    if(dbg.style.display==='block'){dbg.textContent='Stored for this module (localStorage key '+KEY+'):\n'+JSON.stringify(store.d,null,1)+'\n\nRecent calls:\n'+log.join('\n')}
+  }
+  document.getElementById('dbgBtn').onclick=function(){var d=document.getElementById('dbg');d.style.display=d.style.display==='block'?'none':'block';render()};
+  document.getElementById('reset').onclick=function(){
+    if(!confirm('Erase saved progress for "'+titleEl.textContent+'" and restart it?'))return;
+    try{localStorage.removeItem(KEY)}catch(e){}
+    store={d:{},launches:0};inited=false;window.__reset=true;
+    document.getElementById('f').src='about:blank';
+    setTimeout(function(){location.reload()},50)};
+  window.addEventListener('storage',function(e){if(e.key===KEY)store=load()});
+  if(meta){document.getElementById('f').src='modules/'+slug+'/index.html'}
+  else titleEl.textContent='Unknown module: '+slug;
+  render();
+})();
+</script>
+</body></html>

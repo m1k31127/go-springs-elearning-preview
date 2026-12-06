@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="GO-SPRINGS-MGMT02-ACCOUNTABILITY-2026" version="1.2"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <imsmd:lom>
+      <imsmd:general>
+        <imsmd:title>
+          <imsmd:langstring xml:lang="en-GB">G&amp;O Springs — Accountability &amp; Ownership</imsmd:langstring>
+        </imsmd:title>
+        <imsmd:description>
+          <imsmd:langstring xml:lang="en-GB">Management &amp; Leadership pathway, Module 2. Interactive e-learning for G&amp;O Springs managers, team leaders and supervisors, about 20 minutes: an honest self-rating, ownership, three branching scenarios with reflection, the Blame or Own? and Action Tracker games, delegation and follow-up, holding people to account, avoiding blame culture, a 10-question quiz (100% required to pass) and a printable commitments page.</imsmd:langstring>
+        </imsmd:description>
+      </imsmd:general>
+    </imsmd:lom>
+  </metadata>
+  <organizations default="GO_MGMT02_ORG">
+    <organization identifier="GO_MGMT02_ORG">
+      <title>G&amp;O Springs — Accountability &amp; Ownership</title>
+      <item identifier="ITEM_MGMT02" identifierref="RES_MGMT02">
+        <title>Accountability &amp; Ownership</title>
+        <adlcp:masteryscore>100</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES_MGMT02" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="assets/favicon.svg"/>
+      <file href="assets/fonts/Raleway-Variable.ttf"/>
+      <file href="assets/img/flowline.jpg"/>
+      <file href="assets/img/hall.jpg"/>
+      <file href="assets/img/heat.jpg"/>
+      <file href="assets/img/quality.jpg"/>
+      <file href="assets/img/team.jpg"/>
+      <file href="assets/logo-slashes.svg"/>
+      <file href="assets/logo-white.svg"/>
+      <file href="assets/logo.svg"/>
+      <file href="css/base.css"/>
+      <file href="css/extra.css"/>
+      <file href="css/mod.css"/>
+      <file href="index.html"/>
+      <file href="js/app.js"/>
+      <file href="js/content.js"/>
+      <file href="js/scorm.js"/>
+      <file href="imsmanifest.xml"/>
+    </resource>
+  </resources>
+</manifest>
