@@ -183,7 +183,7 @@
   var draw = {
     welcome: function (el) {
       el.innerHTML = '<div class="screen"><div class="hero"><div class="hero-copy"><p class="kicker">All colleagues &middot; Dignity &amp; Diversity</p><h1 class="display">Dignity &amp; Diversity at Work</h1>' +
-        '<p class="lead">Everyone at G&amp;O deserves to come to work and be treated with respect, whoever they are. This module is about how we treat each other: on the factory floor, in the office and in the group chat.</p>' +
+        '<p class="lead">Everyone at G&amp;O deserves to come to work and be treated with respect, whoever they are. This module is about how we treat each other: wherever we work, face to face and in the group chat.</p>' +
         '<div class="chips-row"><span class="tag">About 20&ndash;25 minutes</span><span class="tag">The 9 protected characteristics</span><span class="tag">3 games</span><span class="tag">Real G&amp;O situations</span><span class="tag">10-question quiz</span></div></div>' +
         '<div class="hero-img team"></div></div>' +
         '<div class="panel"><h3>What you\'ll do</h3><div class="grid3" style="margin-top:10px"><div><b>1. Be honest</b><p class="hint">Rate how you really treat people today. Nobody else scores it.</p></div>' +
