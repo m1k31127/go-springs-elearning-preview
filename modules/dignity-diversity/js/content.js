@@ -84,7 +84,7 @@ window.GO_CONTENT = {
     { t: "Joking together about your own terrible parking.", k: "b", w: "Banter. Laughing at yourself doesn't put anyone else down." },
     { t: "Sharing a meme mocking a colleague's religion in the team group chat.", k: "x", w: "Crosses the line. Group chats about work count, and this targets religion." },
     { t: "\"Jokes\" about whether a pregnant colleague will \"even bother coming back\".", k: "x", w: "Crosses the line. It relates to pregnancy and maternity, and it undermines her." },
-    { t: "A team quiz-night rivalry that everyone signed up for.", k: "b", w: "Banter. Everyone's in on it and it's not personal." },
+    { t: "A team quiz rivalry that everyone signed up for.", k: "b", w: "Banter. Everyone's in on it and it's not personal." },
     { t: "Hiding a colleague's tools every day \"for a laugh\" when they've clearly had enough.", k: "x", w: "Crosses the line. It's repeated, one-way and they've had enough. That's bullying." },
     { t: "Comments about a colleague's body as she walks across the factory floor.", k: "x", w: "Crosses the line. Unwanted comments of a sexual nature can be sexual harassment." },
     { t: "Teasing a colleague that the coffee machine \"has it in for her\" after it ate her coins again. She's laughing hardest.", k: "b", w: "Banter. It's about a situation, not who she is, and she's enjoying it." },
@@ -115,7 +115,7 @@ window.GO_CONTENT = {
   },
   scen: [
     { t: "The group chat", tag: "You witness it \u00b7 Team group chat", img: "team.jpg",
-      set: "It's Saturday night. Someone posts a \"funny\" meme in the team's group chat that mocks the religion Yusuf follows. A few laughing emojis appear. Yusuf is in the group and hasn't replied.",
+      set: "It's Saturday evening. Someone posts a \"funny\" meme in the team's group chat that mocks the religion Yusuf follows. A few laughing emojis appear. Yusuf is in the group and hasn't replied.",
       steps: [
         { q: "What do you do?", o: [
           { t: "Add a laughing emoji. It's the weekend and it's not a big deal.", v: 0, r: "Your emoji tells Yusuf the whole team finds it funny. G&O's handbook covers work-related situations, including social media, so this counts even at the weekend." },
