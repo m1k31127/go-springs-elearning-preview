@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="GO-SPRINGS-REWORK-KNOCKON-2026" version="1.2"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd
+                      http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd
+                      http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <imsmd:lom>
+      <imsmd:general>
+        <imsmd:title>
+          <imsmd:langstring xml:lang="en-GB">G&amp;O Springs — Getting it Right First Time: Rework and its Knock-on Effect</imsmd:langstring>
+        </imsmd:title>
+        <imsmd:description>
+          <imsmd:langstring xml:lang="en-GB">For all G&amp;O Springs colleagues. Interactive e-learning, about 15-20 minutes: why getting it right first time matters, what rework is, the six checks before a spring moves on (square, ID, OD, free length, to spec, no scuffs), the knock-on effect of rework, a quick checklist, the Follow the spring journey game, and a 9-question assessment (100% required to pass).</imsmd:langstring>
+        </imsmd:description>
+      </imsmd:general>
+    </imsmd:lom>
+  </metadata>
+  <organizations default="GO_RW_ORG">
+    <organization identifier="GO_RW_ORG">
+      <title>G&amp;O Springs — Getting it Right First Time: Rework and its Knock-on Effect</title>
+      <item identifier="ITEM_RW" identifierref="RES_RW">
+        <title>Getting it Right First Time: Rework and its Knock-on Effect</title>
+        <adlcp:masteryscore>100</adlcp:masteryscore>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES_RW" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="assets/favicon.svg"/>
+      <file href="assets/fonts/Raleway-Variable.ttf"/>
+      <file href="assets/img/cnc-autocoiling.jpg"/>
+      <file href="assets/img/mandrel-coiling.jpg"/>
+      <file href="assets/img/spring-manufacture.jpg"/>
+      <file href="assets/logo-slashes.svg"/>
+      <file href="assets/logo-white.svg"/>
+      <file href="assets/logo.svg"/>
+      <file href="css/base.css"/>
+      <file href="css/extra.css"/>
+      <file href="css/mod.css"/>
+      <file href="css/rw.css"/>
+      <file href="index.html"/>
+      <file href="js/app.js"/>
+      <file href="js/content.js"/>
+      <file href="js/scorm.js"/>
+      <file href="imsmanifest.xml"/>
+    </resource>
+  </resources>
+</manifest>
